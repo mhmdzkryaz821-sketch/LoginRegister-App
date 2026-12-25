@@ -60,6 +60,9 @@ the container is removed.
 
 ## Bonus Features
 - **Docker Compose:** `docker compose up -d --build` to start, `docker compose down` to stop.
+- **Makefile:** `make build`, `make run`, `make stop`.
+- **Healthcheck:** the Dockerfile checks `login.php` every 30 seconds; `docker ps` shows `healthy`.
+
 ## Assignment 3 - VPS Deployment
 
 ### Deployment Environment
@@ -77,6 +80,7 @@ the container is removed.
 
 ```bash
 sudo apt update
+sudo apt install -y git
 sudo apt install docker.io -y
 sudo systemctl enable --now docker
 
@@ -105,8 +109,6 @@ https://6b2e6251553768acdf7e996b-047321.node-eu-10a1.iximiuz.com/login.php
 ### Hosting Limitation
 
 The application was deployed on a real Ubuntu virtual machine provided by iximiuz Labs. The public URL is temporary and remains accessible while the playground session is active.
-- **Makefile:** `make build`, `make run`, `make stop`.
-- **Healthcheck:** the Dockerfile checks `login.php` every 30 seconds; `docker ps` shows `healthy`.
 
 ## Attribution
 This project was written from scratch for the OS Lab course.
